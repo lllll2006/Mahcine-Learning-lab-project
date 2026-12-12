@@ -1,0 +1,60 @@
+{
+ "n_products": 1364,
+ "results": [
+  {
+   "system": "always SAFE (baseline)",
+   "accuracy (a)": 0.9085,
+   "recall (a)": 0.0,
+   "precision (a)": NaN,
+   "false_SAFE (a)": 1747,
+   "false_NOT_SAFE (a)": 0,
+   "accuracy (b)": 0.7751,
+   "recall (b)": 0.0
+  },
+  {
+   "system": "rules-only word list (baseline)",
+   "accuracy (a)": 0.9902,
+   "recall (a)": 0.9668,
+   "precision (a)": 0.9285,
+   "false_SAFE (a)": 58,
+   "false_NOT_SAFE (a)": 130,
+   "accuracy (b)": 0.9819,
+   "recall (b)": 0.9734
+  },
+  {
+   "system": "FINAL, normal mode",
+   "accuracy (a)": 0.9892,
+   "recall (a)": 0.9697,
+   "precision (a)": 0.9167,
+   "false_SAFE (a)": 53,
+   "false_NOT_SAFE (a)": 154,
+   "accuracy (b)": 0.9803,
+   "recall (b)": 0.9765
+  },
+  {
+   "system": "FINAL, strict mode (app default), vs contains labels",
+   "accuracy (a)": 0.9845,
+   "recall (a)": 0.9954,
+   "precision (a)": 0.8579,
+   "false_SAFE (a)": 8,
+   "false_NOT_SAFE (a)": 288,
+   "accuracy (b)": 0.9735,
+   "recall (b)": 0.9958
+  },
+  {
+   "system": "FINAL, strict mode, vs contains + traces labels",
+   "accuracy (a)": 0.9877,
+   "recall (a)": 0.9619,
+   "precision (a)": 0.9206,
+   "false_SAFE (a)": 74,
+   "false_NOT_SAFE (a)": 161,
+   "accuracy (b)": 0.9783,
+   "recall (b)": 0.9716
+  }
+ ],
+ "causes": {
+  "A. \"may contain\" allergen labelled as contains (OFF label)": 45,
+  "C. derived by OFF from the text, missed by us": 5,
+  "B. label only from the user-entered allergen field": 3
+ }
+}

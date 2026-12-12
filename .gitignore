@@ -1,0 +1,11 @@
+# downloaded at run time (pinned commit), not committed
+taxonomies/
+# fresh OFF extract written by the notebook (the committed snapshot is data/off_en_products_2026-10-07.csv.xz)
+data/off_en_products.csv.gz
+__pycache__/
+.ipynb_checkpoints/
+# the test app saves its menu here (shared by its users; not part of the repo)
+menu_data.json
+menu_data.tmp
+.venv/
+.pytest_cache/
